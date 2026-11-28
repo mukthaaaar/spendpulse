@@ -1,0 +1,6 @@
+{
+  "name": "SpendPulse",
+  "description": "Real-time daily cash flow tracker, category breakdown, and personal spending feed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
